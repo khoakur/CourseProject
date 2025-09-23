@@ -1,0 +1,28 @@
+{
+  "name": "courseproject",
+  "version": "1.0.0",
+  "description": "Course project for practicing HTML, CSS",
+  "source": "src/index.html",
+  "scripts": {
+    "start": "parcel",
+    "build": "parcel build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khoakur/CourseProject.git"
+  },
+  "author": "khoakur",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/khoakur/CourseProject/issues"
+  },
+  "homepage": "https://github.com/khoakur/CourseProject#readme",
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.0",
+    "concat": "^1.0.3",
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}

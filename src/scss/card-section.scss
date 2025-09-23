@@ -1,0 +1,51 @@
+.card-section
+{
+  padding: 116px 0;
+  background-color: $_descriptionColor;
+}
+
+.card-section-wrap
+{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 89px 29px;
+  
+  .card {
+    max-width: 370px;
+
+    .card-img {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 29px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    }
+
+    .card-title
+    {
+      text-transform: uppercase;
+      text-align: center;
+      font-size: 24px;
+      font-weight: $_black;
+      font-family: $_mainFont;
+      text-align: center;
+      color: $_cardTitle;
+      margin-bottom: 20px;
+    }
+
+    .card-discriptions {
+      p {
+        font-size: 18px;
+        font-weight: $_regular;
+        font-family: $_mainFont;
+        color: $_cardDiscription;
+        text-align: center;
+      }
+    }
+  }
+
+}

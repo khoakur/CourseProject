@@ -1,0 +1,78 @@
+.swiper
+{
+  margin-bottom: 31px;
+
+  .swiper-wrapper {
+    display: flex;
+
+    .swiper-slide {
+      display: flex;
+      width: 100%;
+
+      .swiper-img {
+        flex: 0 0 49%;
+        height: 490px;
+        overflow: hidden;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          display: block;
+      }
+    }
+
+    .swiper-content {
+      height: 490px;
+      flex: 1;
+      background: $_swiperBackgroudText;
+      display: flex;
+      flex-direction: column;
+      justify-content:center;
+      align-items: flex-start;
+      padding: 96px 130px 136px 169px; 
+
+      .swiper-text {
+        font-size: 36px;
+        font-style: italic;
+        font-weight: $_regular;
+        font-family: $_swiperText;
+        color: $_descriptionColor;
+        margin-bottom: 27px;
+      }
+
+      .swiper-author {
+        font-size: 13px;
+        font-weight: $_bold;
+        font-family: $_mainFont;
+        color: $_descriptionColor;
+        text-transform: uppercase;
+      }
+    }
+  }
+}
+}
+
+.swiper-section {
+  .swiper-pagination {
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+
+    .swiper-pagination-bullet {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: $_descriptionColor;
+      border: 1px solid $_swiperActiveColor;
+      opacity: 1;
+    }
+
+    .swiper-pagination-bullet-active {
+      background: $_swiperActiveColor;
+    }
+  }
+}
+
+

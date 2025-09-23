@@ -1,0 +1,52 @@
+.download-section 
+{ 
+  padding: 119px 0 114px 0;
+  background-color: $_descriptionColor;
+}
+
+.download-heading 
+{
+  text-align: center;
+  margin-bottom: 48px;
+
+  .download-title {
+    font-size: 30px;
+    font-weight: $_medium;
+    font-family: $_mainFont;
+    color: $_downloadText;
+    margin-bottom: 25px;
+  }
+
+  .download-description{
+    font-size: 18px;
+    font-weight: $_bold;
+    font-family: $_mainFont;
+    color: $_downloadText;
+    text-transform: uppercase;
+  }
+}
+
+.download-section-btw
+{
+  width: 370px;
+  height: 70px;
+  font-size: 24px;
+  font-weight: $_black;
+  font-family: $_mainFont;
+  color: $_descriptionColor;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  background-color: $_buttonColor;
+  display: block;
+  margin: 0 auto;
+
+  &:hover {
+    background-color: $_buttonColorActive;
+  }
+
+  &:active {
+    background-color: $_buttonColor;
+    box-shadow: 3px 3px 15px $_buttonColor;
+  }
+}

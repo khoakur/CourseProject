@@ -1,0 +1,16 @@
+@mixin footer-title {
+  font-size: 18px;
+  font-weight: $_bold;
+  font-family: $_mainFont;
+  text-transform: uppercase;
+  color: $_descriptionColor;
+  text-align: center;
+}
+
+@mixin footer-description {
+  font-size: 18px;
+  font-weight: $_regular;
+  font-family: $_mainFont;
+  color: $_descriptionColor;
+  text-align: center;
+}

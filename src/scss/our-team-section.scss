@@ -1,0 +1,90 @@
+.our-team-section
+{
+  padding: 114px 0;
+}
+
+.our-team-card-wrap 
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .our-team-card
+  {
+    width: 270px;
+
+    .our-team-img {
+      width: 270px;
+      height: 270px;
+      overflow: hidden;
+      margin-bottom: 30px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .our-team-title {
+      margin-bottom: 18px;
+
+      .our-team-name {
+        font-size: 24px;
+        font-family: $_mainFont;
+        font-weight: $_bold;
+        color: $_cardTitle;
+        margin-bottom: 5px;
+      }
+
+      .our-team-position {
+        font-size: 18px;
+        font-family: $_mainFont;
+        font-weight: $_regular;
+        color: $_buttonColor;
+        text-transform: uppercase;
+      }
+    }
+
+    .our-team-descriptions {
+      margin-bottom: 38px;
+
+      p {
+        font-size: 18px;
+        font-family: $_mainFont;
+        font-weight: $_regular;
+        color: $_cardDiscription;
+      }
+    }
+
+    .our-team-social {
+      display: flex;
+      justify-content: flex-start; 
+      align-items: center; 
+
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 39px;
+        height: 39px;
+
+        img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        transition: transform 0.2s; 
+
+          &:hover {
+          transform: scale(1.1); 
+        }
+      }
+
+        &:not(:last-child) {
+        margin-right: 6px;
+      }
+      }
+    }
+  }
+}
+
